@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulce Sabor - Restaurante</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#fff7ed',
+                            100: '#ffedd5',
+                            200: '#fed7aa',
+                            300: '#fdba74',
+                            400: '#fb923c',
+                            500: '#f97316',
+                            600: '#ea580c',
+                            700: '#c2410c',
+                            800: '#9a3412',
+                            900: '#7c2d12',
+                        },
+                        accent: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            300: '#86efac',
+                            400: '#4ade80',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                        },
+                        warm: {
+                            50: '#fefce8',
+                            100: '#fef3c7',
+                            200: '#fde68a',
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                            800: '#92400e',
+                            900: '#78350f',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gradient-to-br from-warm-50 to-primary-50 text-gray-800 font-sans">
+    <!-- Navigation -->
+    <nav class="bg-white/95 backdrop-blur-sm shadow-lg fixed w-full top-0 z-50 border-b-2 border-primary-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-18">
+                <div class="flex-shrink-0">
+                    <h1 class="text-3xl font-bold bg-gradient-to-r from-primary-600 to-primary-800 bg-clip-text text-transparent">
+                        🍽️ Dulce Sabor
+                    </h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#inicio" class="text-gray-700 hover:text-primary-600 px-4 py-2 text-sm font-semibold transition-all duration-300 hover:bg-primary-50 rounded-full">Inicio</a>
+                        <a href="#menu" class="text-gray-700 hover:text-primary-600 px-4 py-2 text-sm font-semibold transition-all duration-300 hover:bg-primary-50 rounded-full">Menú</a>
+                        <a href="#nosotros" class="text-gray-700 hover:text-primary-600 px-4 py-2 text-sm font-semibold transition-all duration-300 hover:bg-primary-50 rounded-full">Nosotros</a>
+                        <a href="#contacto" class="text-gray-700 hover:text-primary-600 px-4 py-2 text-sm font-semibold transition-all duration-300 hover:bg-primary-50 rounded-full">Contacto</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="pt-20 bg-gradient-to-br from-primary-400 via-primary-500 to-primary-600 relative overflow-hidden">
+        <div class="absolute inset-0 bg-black/10"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-primary-600/20 to-transparent"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
+            <div class="text-center">
+                <div class="mb-6">
+                    <span class="text-6xl mb-4 block">🌟</span>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 drop-shadow-lg">
+                    Bienvenidos a
+                    <span class="block text-warm-200 mt-2">Dulce Sabor</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-white/90 mb-10 max-w-4xl mx-auto leading-relaxed drop-shadow-md">
+                    ✨ Descubre una experiencia culinaria única donde cada plato cuenta una historia de sabores auténticos y tradición familiar ✨
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="#menu" class="inline-block bg-gradient-to-r from-warm-400 to-warm-500 text-white px-10 py-5 rounded-full text-xl font-bold hover:from-warm-500 hover:to-warm-600 transform hover:scale-105 transition-all duration-300 shadow-2xl hover:shadow-warm-500/25 border-2 border-warm-300">
+                        🍽️ Ver Nuestro Menú
+                    </a>
+                    <a href="#contacto" class="inline-block bg-white/20 backdrop-blur-sm text-white px-10 py-5 rounded-full text-xl font-bold hover:bg-white/30 transition-all duration-300 border-2 border-white/30">
+                        📞 Reservar Mesa
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Decorative elements -->
+        <div class="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-white to-transparent"></div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20 bg-gradient-to-b from-white to-warm-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-5xl mb-4 block">🍴</span>
+                <h2 class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-primary-600 to-primary-800 bg-clip-text text-transparent mb-6">
+                    Nuestro Delicioso Menú
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Platos preparados con ingredientes frescos y el amor de la cocina tradicional</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-primary-400 to-warm-400 mx-auto mt-6 rounded-full"></div>
+            </div>
+
+            <div class="grid gap-16">
+                <!-- Entradas -->
+                <div class="bg-gradient-to-br from-accent-50 to-accent-100 rounded-3xl p-10 shadow-xl border border-accent-200">
+                    <div class="text-center mb-8">
+                        <span class="text-4xl mb-2 block">🥗</span>
+                        <h3 class="text-3xl font-bold text-accent-700 mb-2">Entradas Deliciosas</h3>
+                        <div class="w-16 h-1 bg-gradient-to-r from-accent-400 to-accent-600 mx-auto rounded-full"></div>
+                    </div>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-accent-400">
+                            <div class="text-2xl mb-3">🥟</div>
+                            <h4 class="font-bold text-gray-900 mb-3 text-lg">Tostones Rellenos</h4>
+                            <p class="text-gray-600">Con pollo, camarones o vegetales frescos</p>
+                        </div>
+                        <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-warm-400">
+                            <div class="text-2xl mb-3">🧀</div>
+                            <h4 class="font-bold text-gray-900 mb-3 text-lg">Croquetas Caseras</h4>
+                            <p class="text-gray-600">De jamón, pollo o queso derretido</p>
+                        </div>
+                        <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-primary-400">
+                            <div class="text-2xl mb-3">🍲</div>
+                            <h4 class="font-bold text-gray-900 mb-3 text-lg">Sopa del Día</h4>
+                            <p class="text-gray-600">Preparada con ingredientes frescos del día</p>
+                        </div>
+                        <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-accent-500 md:col-span-2 lg:col-span-1">
+                            <div class="text-2xl mb-3">🥬</div>
+                            <h4 class="font-bold text-gray-900 mb-3 text-lg">Ensalada Mixta</h4>
+                            <p class="text-gray-600">Lechuga, tomate, cebolla morada, maíz y aderezo especial</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Platos Fuertes -->
+                <div class="bg-gradient-to-br from-primary-100 to-primary-200 rounded-3xl p-10 shadow-xl border border-primary-300">
+                    <div class="text-center mb-8">
+                        <span class="text-4xl mb-2 block">🍖</span>
+                        <h3 class="text-3xl font-bold text-primary-800 mb-2">Platos Principales</h3>
+                        <div class="w-16 h-1 bg-gradient-to-r from-primary-500 to-primary-700 mx-auto rounded-full"></div>
+                    </div>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-primary-500">
+                            <div class="text-2xl mb-3">🍗</div>
+                            <h4 class="font-bold text-gray-900 mb-3 text-lg">Pollo a la Plancha</h4>
+                            <p class="text-gray-600">Acompañado de arroz, habichuelas y ensalada fresca</p>
+                        </div>
+                        <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-warm-500">
+                            <div class="text-2xl mb-3">🍝</div>
+                            <h4 class="font-bold text-gray-900 mb-3 text-lg">Pasta Alfredo o Boloñesa</h4>
+                            <p class="text-gray-600">Con opción de pollo o camarones jugosos</p>
+                        </div>
+                        <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-accent-500">
+                            <div class="text-2xl mb-3">🥩</div>
+                            <h4 class="font-bold text-gray-900 mb-3 text-lg">Churrasco a la Parrilla</h4>
+                            <p class="text-gray-600">Con papas rústicas y ensalada del chef</p>
+                        </div>
+                        <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-primary-400">
+                            <div class="text-2xl mb-3">🐟</div>
+                            <h4 class="font-bold text-gray-900 mb-3 text-lg">Pescado al Coco</h4>
+                            <p class="text-gray-600">Estilo caribeño, con tostones o arroz aromático</p>
+                        </div>
+                        <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-warm-400 md:col-span-2 lg:col-span-1">
+                            <div class="text-2xl mb-3">🧄</div>
+                            <h4 class="font-bold text-gray-900 mb-3 text-lg">Lasagna Horneada</h4>
+                            <p class="text-gray-600">De carne o vegetariana, gratinada al horno</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Acompañamientos -->
+                <div class="bg-gradient-to-br from-warm-100 to-warm-200 rounded-3xl p-10 shadow-xl border border-warm-300">
+                    <div class="text-center mb-8">
+                        <span class="text-4xl mb-2 block">🍚</span>
+                        <h3 class="text-3xl font-bold text-warm-800 mb-2">Acompañamientos</h3>
+                        <div class="w-16 h-1 bg-gradient-to-r from-warm-500 to-warm-700 mx-auto rounded-full"></div>
+                    </div>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center border-t-4 border-warm-400">
+                            <div class="text-3xl mb-3">🍚</div>
+                            <h4 class="font-bold text-gray-900 text-lg">Arroz blanco o moro</h4>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center border-t-4 border-primary-400">
+                            <div class="text-3xl mb-3">🍌</div>
+                            <h4 class="font-bold text-gray-900 text-lg">Tostones o maduros</h4>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center border-t-4 border-accent-400">
+                            <div class="text-3xl mb-3">🍟</div>
+                            <h4 class="font-bold text-gray-900 text-lg">Papas fritas o salteadas</h4>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center border-t-4 border-warm-500">
+                            <div class="text-3xl mb-3">🥦</div>
+                            <h4 class="font-bold text-gray-900 text-lg">Vegetales al vapor</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Postres y Bebidas -->
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <!-- Postres -->
+                    <div class="bg-gradient-to-br from-primary-100 to-warm-100 rounded-3xl p-10 shadow-xl border border-primary-200">
+                        <div class="text-center mb-8">
+                            <span class="text-4xl mb-2 block">🍰</span>
+                            <h3 class="text-3xl font-bold text-primary-800 mb-2">Postres Irresistibles</h3>
+                            <div class="w-16 h-1 bg-gradient-to-r from-primary-400 to-warm-400 mx-auto rounded-full"></div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-warm-400">
+                                <div class="flex items-center">
+                                    <span class="text-2xl mr-4">🍮</span>
+                                    <h4 class="font-bold text-gray-900 text-lg">Flan de leche casero</h4>
+                                </div>
+                            </div>
+                            <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-primary-400">
+                                <div class="flex items-center">
+                                    <span class="text-2xl mr-4">🍫</span>
+                                    <h4 class="font-bold text-gray-900 text-lg">Bizcocho de chocolate caliente</h4>
+                                </div>
+                            </div>
+                            <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-accent-400">
+                                <div class="flex items-center">
+                                    <span class="text-2xl mr-4">🥛</span>
+                                    <h4 class="font-bold text-gray-900 text-lg">Tres leches</h4>
+                                </div>
+                            </div>
+                            <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-warm-500">
+                                <div class="flex items-center">
+                                    <span class="text-2xl mr-4">🍨</span>
+                                    <h4 class="font-bold text-gray-900 text-lg">Helado artesanal</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bebidas -->
+                    <div class="bg-gradient-to-br from-accent-100 to-primary-100 rounded-3xl p-10 shadow-xl border border-accent-200">
+                        <div class="text-center mb-8">
+                            <span class="text-4xl mb-2 block">🥤</span>
+                            <h3 class="text-3xl font-bold text-accent-800 mb-2">Bebidas Refrescantes</h3>
+                            <div class="w-16 h-1 bg-gradient-to-r from-accent-400 to-primary-400 mx-auto rounded-full"></div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-accent-400">
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center">
+                                        <span class="text-2xl mr-4">🍹</span>
+                                        <div>
+                                            <h4 class="font-bold text-gray-900 text-lg">Jugos Naturales</h4>
+                                            <p class="text-gray-600 text-sm">Chinola, limón, piña, etc.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-primary-400">
+                                <div class="flex items-center">
+                                    <span class="text-2xl mr-4">🥤</span>
+                                    <h4 class="font-bold text-gray-900 text-lg">Refrescos</h4>
+                                </div>
+                            </div>
+                            <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-warm-400">
+                                <div class="flex items-center">
+                                    <span class="text-2xl mr-4">💧</span>
+                                    <h4 class="font-bold text-gray-900 text-lg">Agua mineral</h4>
+                                </div>
+                            </div>
+                            <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-accent-500">
+                                <div class="flex items-center">
+                                    <span class="text-2xl mr-4">🥛</span>
+                                    <h4 class="font-bold text-gray-900 text-lg">Batidas naturales</h4>
+                                </div>
+                            </div>
+                            <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-l-4 border-primary-500">
+                                <div class="flex items-center">
+                                    <span class="text-2xl mr-4">☕</span>
+                                    <h4 class="font-bold text-gray-900 text-lg">Café o té</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="nosotros" class="py-20 bg-gradient-to-br from-warm-50 to-primary-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-5xl mb-4 block">👨‍🍳</span>
+                <h2 class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-primary-600 to-warm-600 bg-clip-text text-transparent mb-6">
+                    Nuestra Historia
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-primary-400 to-warm-400 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="bg-white p-10 rounded-3xl shadow-xl border border-primary-200">
+                    <div class="space-y-6 text-gray-700 leading-relaxed text-lg">
+                        <p class="flex items-start">
+                            <span class="text-2xl mr-4 mt-1">🏠</span>
+                            En Dulce Sabor, creemos que la comida es mucho más que nutrición: es cultura, tradición y amor servido en cada plato.
+                        </p>
+                        <p class="flex items-start">
+                            <span class="text-2xl mr-4 mt-1">👨‍🍳</span>
+                            Nuestro equipo de chefs experimentados selecciona cuidadosamente cada ingrediente, trabajando con proveedores locales.
+                        </p>
+                        <p class="flex items-start">
+                            <span class="text-2xl mr-4 mt-1">❤️</span>
+                            Cada receta cuenta una historia, cada plato es preparado con la pasión y dedicación que nos caracteriza.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-primary-500 to-warm-500 p-10 rounded-3xl shadow-xl text-white">
+                    <h3 class="text-2xl font-bold mb-6 flex items-center">
+                        <span class="text-3xl mr-3">⭐</span>
+                        ¿Por qué elegirnos?
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-warm-200 mr-4 text-xl">🌱</span>
+                            <span class="text-lg">Ingredientes frescos y de calidad premium</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-warm-200 mr-4 text-xl">📜</span>
+                            <span class="text-lg">Recetas tradicionales auténticas</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-warm-200 mr-4 text-xl">🏡</span>
+                            <span class="text-lg">Ambiente familiar y acogedor</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-warm-200 mr-4 text-xl">👥</span>
+                            <span class="text-lg">Servicio personalizado y atento</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-warm-200 mr-4 text-xl">💰</span>
+                            <span class="text-lg">Precios justos y accesibles</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-20 bg-gradient-to-br from-primary-600 to-warm-600 relative overflow-hidden">
+        <div class="absolute inset-0 bg-black/10"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-5xl mb-4 block">📞</span>
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-6 drop-shadow-lg">
+                    ¡Contáctanos Ahora!
+                </h2>
+                <p class="text-xl text-white/90 max-w-3xl mx-auto drop-shadow-md">Estamos aquí para servirte. Visítanos o contáctanos para reservaciones</p>
+                <div class="w-24 h-1 bg-white/50 mx-auto mt-6 rounded-full"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white/95 backdrop-blur-sm p-8 rounded-3xl text-center shadow-2xl hover:shadow-3xl transition-all duration-300 hover:-translate-y-2 border border-white/20">
+                    <div class="w-20 h-20 bg-gradient-to-br from-primary-400 to-primary-600 rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg">
+                        <span class="text-white text-3xl">📍</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Nuestra Ubicación</h3>
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        Calle Principal #123<br>
+                        Centro de la Ciudad<br>
+                        <span class="font-semibold text-primary-600">República Dominicana</span>
+                    </p>
+                </div>
+
+                <div class="bg-white/95 backdrop-blur-sm p-8 rounded-3xl text-center shadow-2xl hover:shadow-3xl transition-all duration-300 hover:-translate-y-2 border border-white/20">
+                    <div class="w-20 h-20 bg-gradient-to-br from-accent-400 to-accent-600 rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg">
+                        <span class="text-white text-3xl">📞</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Llámanos</h3>
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        <span class="font-semibold text-accent-600">(809) 123-4567</span><br>
+                        <span class="font-semibold text-accent-600">(829) 987-6543</span>
+                    </p>
+                </div>
+
+                <div class="bg-white/95 backdrop-blur-sm p-8 rounded-3xl text-center shadow-2xl hover:shadow-3xl transition-all duration-300 hover:-translate-y-2 border border-white/20">
+                    <div class="w-20 h-20 bg-gradient-to-br from-warm-400 to-warm-600 rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg">
+                        <span class="text-white text-3xl">🕒</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Horarios</h3>
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        <span class="font-semibold text-warm-600">Lunes - Domingo</span><br>
+                        11:00 AM - 10:00 PM
+                    </p>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="tel:8091234567" class="inline-block bg-gradient-to-r from-accent-400 to-accent-600 text-white px-10 py-5 rounded-full text-xl font-bold hover:from-accent-500 hover:to-accent-700 transform hover:scale-105 transition-all duration-300 shadow-2xl hover:shadow-accent-500/25 border-2 border-accent-300">
+                        📞 Llamar Ahora
+                    </a>
+                    <a href="#menu" class="inline-block bg-white/20 backdrop-blur-sm text-white px-10 py-5 rounded-full text-xl font-bold hover:bg-white/30 transition-all duration-300 border-2 border-white/30">
+                        🍽️ Ver Menú Completo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-gray-900 to-gray-800 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="text-center md:text-left">
+                    <h3 class="text-3xl font-bold bg-gradient-to-r from-primary-400 to-warm-400 bg-clip-text text-transparent mb-6">
+                        🍽️ Dulce Sabor
+                    </h3>
+                    <p class="text-gray-300 leading-relaxed text-lg">
+                        Donde cada comida es una celebración de sabores auténticos y tradición familiar. ¡Te esperamos!
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <h4 class="text-xl font-bold mb-6 text-primary-400">Enlaces Rápidos</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#inicio" class="text-gray-300 hover:text-primary-400 transition-colors text-lg hover:underline">🏠 Inicio</a></li>
+                        <li><a href="#menu" class="text-gray-300 hover:text-primary-400 transition-colors text-lg hover:underline">🍽️ Menú</a></li>
+                        <li><a href="#nosotros" class="text-gray-300 hover:text-primary-400 transition-colors text-lg hover:underline">👥 Nosotros</a></li>
+                        <li><a href="#contacto" class="text-gray-300 hover:text-primary-400 transition-colors text-lg hover:underline">📞 Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="text-center md:text-right">
+                    <h4 class="text-xl font-bold mb-6 text-warm-400">Síguenos</h4>
+                    <div class="flex justify-center md:justify-end space-x-6">
+                        <a href="#" class="text-3xl hover:text-primary-400 transition-colors transform hover:scale-110" aria-label="Facebook">📘</a>
+                        <a href="#" class="text-3xl hover:text-primary-400 transition-colors transform hover:scale-110" aria-label="Instagram">📷</a>
+                        <a href="#" class="text-3xl hover:text-primary-400 transition-colors transform hover:scale-110" aria-label="WhatsApp">💬</a>
+                    </div>
+                    <p class="text-gray-400 mt-4">¡Comparte tu experiencia!</p>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+                <p class="text-gray-400 text-lg">© 2024 Dulce Sabor. Todos los derechos reservados. Hecho con ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll effect to navigation
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('shadow-2xl', 'bg-white');
+                nav.classList.remove('bg-white/95');
+            } else {
+                nav.classList.remove('shadow-2xl', 'bg-white');
+                nav.classList.add('bg-white/95');
+            }
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards for animation
+        document.querySelectorAll('.bg-white').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
